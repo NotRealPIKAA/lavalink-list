@@ -1,18 +1,9 @@
-# Requirements for core
-jinja2
-markdown
-mkdocs
-mkdocs-material
-pygments
-pymdown-extensions
-markdown-meta-extension
-
-# Requirements for plugins
-babel
-colorama
-paginate
-regex
-mkdocs-git-authors-plugin
-mkdocs-git-revision-date-localized-plugin
-mkdocs-minify-plugin
-pymdown-extensions
+# Tambola Number Teller App Requirements
+kivy
+kivy-garden
+pyttsx3
+speechrecognition
+pydub
+sqlite3
+numpy
+pillow
